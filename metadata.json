@@ -1,0 +1,6 @@
+{
+  "name": "Reklamasiz",
+  "description": "Telefon internetga ulanganda sayt va ilovalardagi reklama hamda kuzatuvchilarni orqa fonda avtomatik bloklovchi mahalliy DNS himoya ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

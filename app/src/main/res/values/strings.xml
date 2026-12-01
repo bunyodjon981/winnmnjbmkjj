@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">Reklamasiz</string>
+
+    <!-- Navigation -->
+    <string name="nav_shield">Himoya</string>
+    <string name="nav_logs">Jurnal</string>
+    <string name="nav_rules">Qoidalar</string>
+    <string name="nav_settings">Sozlamalar</string>
+
+    <!-- Shield Screen -->
+    <string name="shield_title">Reklamasiz Himoya</string>
+    <string name="shield_status_active">Himoya faol • Reklamasiz rejim</string>
+    <string name="shield_status_waiting">Internet kutilmoqda • Kuzatuv faol</string>
+    <string name="shield_status_inactive">Himoya o‘chirilgan</string>
+    <string name="shield_btn_start">Ishga tushirish</string>
+    <string name="shield_btn_stop">To‘xtatish</string>
+    <string name="shield_desc_active">Sayt va ilovalardagi reklamalar orqa fonda avtomatik bloklanmoqda.</string>
+    <string name="shield_desc_inactive">Internet yoqilganda sayt va ilova reklamalarini avtomatik yo‘qotish uchun tugmani bosing.</string>
+    <string name="net_online_wifi">Internet ulangan • Wi-Fi</string>
+    <string name="net_online_cellular">Internet ulangan • Mobil tarmoq</string>
+    <string name="net_online_other">Internet ulangan</string>
+    <string name="net_offline">Internet o‘chirilgan — yoqilganda avtomatik kuzatadi</string>
+    <string name="metric_blocked_total">Bloklangan reklamalar</string>
+    <string name="metric_saved_traffic">Tejalgan trafik</string>
+    <string name="metric_blocked_today">Bugungi bloklar</string>
+    <string name="quick_filters_title">Tezkor filtrlash modullari</string>
+    <string name="filter_app_ads">Ilova reklamalari</string>
+    <string name="filter_app_ads_desc">AdMob, Unity, AppLovin, Yandex Ads</string>
+    <string name="filter_web_ads">Sayt va Pop-up reklamalari</string>
+    <string name="filter_web_ads_desc">Brauzer bannerlari va chalg‘ituvchi oynalar</string>
+    <string name="filter_trackers">Kuzatuvchilar (Trekerlar)</string>
+    <string name="filter_trackers_desc">Yashirin kuzatuv va telemetriya domenlari</string>
+    <string name="recent_blocks_title">Oxirgi bloklangan reklamalar</string>
+    <string name="recent_blocks_empty">Hali reklama qayd etilmadi. Himoyani ishga tushirib internetdan foydalaning.</string>
+    <string name="see_all">Barchasi</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Reklamasiz Himoya Xizmati</string>
+    <string name="notif_channel_desc">Orqa fonda reklama va kuzatuvchilarni bloklash holati</string>
+    <string name="notif_title_active">Reklamasiz himoya faol</string>
+    <string name="notif_title_waiting">Internet kutilmoqda • Kuzatuv faol</string>
+    <string name="notif_text_format">Bloklangan reklamalar: %1$d • Sayt va ilovalar himoyada</string>
+    <string name="notif_action_stop">To‘xtatish</string>
+    <string name="notif_boot_title">Reklamasiz himoya tayyor</string>
+    <string name="notif_boot_text">Orqa fonda avtomatik reklama bloklashni davom ettirish uchun bosing.</string>
+
+    <!-- Logs Screen -->
+    <string name="logs_title">Jonli Kuzatuv Jurnali</string>
+    <string name="logs_search_hint">Domen yoki toifa bo‘yicha qidirish…</string>
+    <string name="logs_clear_btn">Tozalash</string>
+    <string name="logs_clear_confirm_title">Jurnalni tozalash</string>
+    <string name="logs_clear_confirm_msg">Barcha qayd etilgan reklama bloklash tarixi o‘chiriladi. Davom etasizmi?</string>
+    <string name="logs_empty_title">Jurnal hozircha bo‘sh</string>
+    <string name="logs_empty_desc">Himoyani ishga tushirganingizdan so‘ng har bir bloklangan sayt yoki ilova reklamasi shu yerda ko‘rinadi.</string>
+    <string name="action_allowlist">Ruxsat berish</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_confirm">Ha, tozalash</string>
+
+    <!-- Rules Screen -->
+    <string name="rules_title">Qoidalar va Tekshiruv</string>
+    <string name="rules_tab_block">Bloklanganlar</string>
+    <string name="rules_tab_allow">Ruxsat etilganlar</string>
+    <string name="rules_add_hint">Masalan: ads.example.com</string>
+    <string name="rules_add_btn">Qo‘shish</string>
+    <string name="rules_tester_title">Jonli Domen Tekshiruvi</string>
+    <string name="rules_tester_desc">Istalgan sayt yoki reklama manzilini kiritib himoya qanday ishlashini tekshiring</string>
+    <string name="rules_tester_hint">Domenni kiriting (masalan: doubleclick.net)</string>
+    <string name="rules_tester_btn">Tekshirish</string>
+    <string name="rules_empty_block">Maxsus bloklangan domenlar yo‘q. O‘rnatilgan 500+ reklama tarmoqlari avtomatik faol.</string>
+    <string name="rules_empty_allow">Oq ro‘yxat bo‘sh. Agar biror saytga ruxsat bermoqchi bo‘lsangiz, shu yerga qo‘shing.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="settings_dns_title">DNS Server (Tezlik va Xavfsizlik)</string>
+    <string name="settings_background_title">Orqa fon va Avtomatik ishga tushish</string>
+    <string name="settings_autostart_boot">Telefon yonganda avtomatik eslatma</string>
+    <string name="settings_autostart_boot_desc">Qurilma qayta yoqilganda himoyani tiklashga tayyor turadi</string>
+    <string name="settings_always_on_vpn">Doimiy VPN (Always-on VPN)</string>
+    <string name="settings_always_on_vpn_desc">Tizim sozlamalaridan Reklamasiz uchun Doimiy VPN ni yoqing</string>
+    <string name="settings_battery_opt">Batareya cheklovisiz ishlash</string>
+    <string name="settings_battery_opt_desc">Android orqa fon xizmatini to‘xtatib qo‘ymasligi uchun tavsiya etiladi</string>
+    <string name="settings_notif_perm">Bildirishnoma ruxsati</string>
+    <string name="settings_notif_perm_desc">Orqa fon himoyasi holatini ko‘rsatib turish uchun kerak</string>
+    <string name="settings_how_it_works_title">Qanday ishlaydi?</string>
+    <string name="settings_how_it_works_desc">Reklamasiz telefoningizning o‘zida mahalliy DNS VPN tunneli yaratadi. Internet yoqilganda sayt va ilovalarning reklama serverlariga so‘rovlari telefon ichidayoq to‘xtatiladi. Hech qanday shaxsiy ma’lumot tashqi serverga yuborilmaydi.</string>
+</resources>
